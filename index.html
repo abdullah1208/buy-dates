@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Wholesale dates website demo</title>
-<meta name="claude:search" content="A demo homepage for a wholesale dates importer. Scrolling moves one red container from a palm grove, across the sea, into a sorting hall and out to buyers. Below it are a product range with a quote basket, arriving containers, a private-label box preview and a WhatsApp quote builder. Scrollytelling landing page, B2B catalogue site.">
+<title>Quba Dates</title>
+<meta name="claude:search" content="A demo homepage for Quba Dates, a wholesale dates importer. Scrolling moves one red container from a palm grove, across the sea, into a sorting hall and out to buyers. Below it are a product range with a quote basket, arriving containers, a private-label box preview a WhatsApp quote builder and a chat assistant. Scrollytelling landing page, B2B catalogue site.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Figtree:wght@400;500;600;700&display=swap">
 <style>
 :root{color-scheme:light;--earth:#2b0f12;--red:#d63a1e;--sky:#f9b978;--pink:#f7d3c4;--sea:#07434b;--pale:#fff6ee;--ink:#2b0f12}
@@ -22,7 +22,7 @@ label{font-weight:600;font-size:15px;display:grid;gap:5px}
 
 <style>
 header{position:sticky;top:0;z-index:20;background:var(--earth);color:var(--pale);display:flex;align-items:center;gap:8px 22px;height:60px;padding:0 max(2.5vw,16px)}
-header b{font:700 23px "Reem Kufi",sans-serif;margin-right:auto;white-space:nowrap}
+header b{display:flex;align-items:center;gap:9px;font:700 23px "Reem Kufi",sans-serif;margin-right:auto;white-space:nowrap}
 header a:not(.btn){color:inherit;text-decoration:none;padding:12px 0}header a:not(.btn):hover{text-decoration:underline}
 header .btn{min-height:44px;padding:0 15px;white-space:nowrap}
 @media(max-width:860px){header a:not(.btn){display:none}}
@@ -38,7 +38,7 @@ header .btn{min-height:44px;padding:0 15px;white-space:nowrap}
 #steps .on{opacity:1;font-weight:700}
 @media(max-width:720px){#caps article{grid-template-columns:minmax(0,1fr);padding-top:18px;gap:9px}#caps h1,#caps h2{font-size:30px}#caps p{font-size:16px;line-height:1.42}.acts{margin-top:11px}#steps span{display:none}#steps button.on span{display:block;white-space:nowrap}}
 </style>
-<header><b>Rutab House</b><a href="#range">Dates</a><a href="#arriving">Arriving</a><a href="#packing">Packing</a><a href="#quality">Quality</a><a class="btn" href="#quote">Get price&nbsp;<span id="n"></span></a></header>
+<header><b><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><path d="M20 13C14 3 6 4 3 9c7-1 11 1 17 5 6-4 10-6 17-5-3-5-11-6-17 4z" fill="#3fa066"/><ellipse cx="20" cy="26" rx="9" ry="13" fill="#e08a3c"/><path d="M15.500 20q-2 6 1 12M20 18q-1 8 1 16M24.500 20q1 6-1 12" fill="none" stroke="#2b0f12" stroke-opacity=".55" stroke-width="1.600" stroke-linecap="round"/></svg>Quba Dates</b><a href="#range">Dates</a><a href="#arriving">Arriving</a><a href="#packing">Packing</a><a href="#quality">Quality</a><a class="btn" href="#quote">Get price&nbsp;<span id="n"></span></a></header>
 
 <section id="story" aria-label="How dates travel from the grove to your shop"><div id="stage">
 <canvas id="c" role="img" aria-label="Illustration: a red container travels from a palm grove by truck and ship to a sorting hall, where mixed dates are separated by variety and packed into cartons"></canvas>
@@ -98,16 +98,43 @@ dl{margin:0}dl div{display:flex;justify-content:space-between;gap:20px;padding:1
 <style>
 #quote{background:var(--earth);color:var(--pale)}#quote .in{display:grid;grid-template-columns:1fr 1fr;gap:36px 6vw;align-items:start}
 #list{margin:20px 0 0;padding:0;list-style:none}#list li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #ffffff38}#list button{min-height:44px;background:none;border:0;color:inherit;text-decoration:underline;font:500 15px Figtree,sans-serif;cursor:pointer}
-form{display:grid;grid-template-columns:1fr 1fr;gap:16px}form .w{grid-column:1/-1}form label{color:var(--pale)}
+#f{display:grid;grid-template-columns:1fr 1fr;gap:16px}#f .w{grid-column:1/-1}#f label{color:var(--pale)}
 #msg{background:#fff;color:var(--ink);padding:16px;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Figtree,sans-serif;margin:0}
 #out:not([hidden]){display:grid;gap:12px}
 footer{background:var(--red);color:#fff;padding:26px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}footer b{font:700 22px "Reem Kufi",sans-serif}
-@media(max-width:800px){#quote .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){form{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){#quote .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){#f{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section id="quote" class="band"><div class="in"><div><h2>Get today's wholesale price</h2><p style="margin-top:12px">Your list becomes a ready WhatsApp message. Wholesale orders only.</p><ul id="list"></ul></div>
 <div><form id="f"><label for="who">Your name<input id="who" required autocomplete="name"></label><label for="biz">Business name<input id="biz" required autocomplete="organization"></label><label for="city">Delivery city<input id="city" required autocomplete="address-level2"></label><label for="kind">You are a<select id="kind"><option>Wholesaler</option><option>Shop or supermarket</option><option>Sweet maker or bakery</option><option>Hotel or caterer</option><option>Gift box company</option></select></label><button class="btn w">Prepare my message</button></form>
 <div id="out" hidden style="margin-top:18px"><pre id="msg"></pre><div class="acts" style="margin:0"><a class="btn" id="wa" target="_blank" rel="noopener">Open in WhatsApp</a><button class="btn alt" id="cp" type="button">Copy message</button></div><p class="note">Demo: WhatsApp will ask who to send it to. The live site will go straight to the sales number.</p></div></div></div></section>
-<footer><b>Rutab House</b><span>Importer, sorter and packer of Gulf dates</span><span>Demo website. Brand name and details are placeholders.</span></footer>
+<footer><b>Quba Dates</b><span>Importer, sorter and packer of Gulf dates</span><span>Demo website. Business details are samples.</span></footer>
+
+<style>
+#bar{display:none}
+#ask{position:fixed;right:20px;bottom:64px;z-index:30;gap:9px;border-radius:26px;min-height:52px;box-shadow:0 4px 16px #2b0f1255}
+#chat{position:fixed;right:20px;bottom:20px;z-index:50;width:390px;height:min(620px,calc(100vh - 40px));background:var(--pale);color:var(--ink);border-radius:14px;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 10px 50px #2b0f1277}
+#chat[hidden]{display:none}
+#chat .top{background:var(--sea);color:#fff;display:flex;align-items:center;gap:12px;padding:10px 8px 10px 16px}#chat .top div{flex:1;line-height:1.3}#chat .top b{font:700 20px "Reem Kufi",sans-serif;display:block}#chat .top small{font-size:14px}
+#shut{width:46px;height:46px;border:0;background:none;color:#fff;font-size:28px;line-height:1;cursor:pointer}
+#log{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:16px;display:flex;flex-direction:column;gap:10px}
+#log p{padding:10px 14px;border-radius:14px 14px 14px 3px;background:var(--pink);max-width:88%;align-self:flex-start;white-space:pre-line;overflow-wrap:anywhere}#log p.me{align-self:flex-end;background:var(--sea);color:#fff;border-radius:14px 14px 3px 14px}
+#log .opts{display:flex;flex-wrap:wrap;gap:8px}#log .opts>*{min-height:44px;display:inline-flex;align-items:center;padding:0 15px;border-radius:22px;border:1.5px solid var(--red);background:#fff;color:#a82a12;font:600 15px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+#say{display:flex;gap:8px;padding:10px 12px;border-top:1px solid #2b0f1226;background:#fff}#say .btn{padding:0 16px}
+@media(max-width:720px){
+body{padding-bottom:calc(60px + env(safe-area-inset-bottom,0px))}#ask{display:none}
+#bar{position:fixed;inset:auto 0 0;z-index:30;display:grid;grid-template-columns:repeat(5,1fr);background:var(--pale);border-top:1px solid #2b0f1226;padding-bottom:env(safe-area-inset-bottom,0px)}
+#bar a,#bar button{height:60px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;color:var(--ink);background:none;border:0;padding:0;text-decoration:none;font:600 13px Figtree,sans-serif;cursor:pointer}#bar svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}#bar button{background:var(--red);color:#fff}
+#story{height:620vh}#steps{bottom:62px}
+#chat{inset:0;width:auto;height:100vh;height:100dvh;border-radius:0}
+#cards{grid-template-columns:minmax(0,1fr)}.card{display:grid;grid-template-columns:112px minmax(0,1fr);gap:2px 14px;padding:18px 16px;align-items:start}.card svg{height:96px;grid-row:1/5;align-self:center}.card>:not(svg){grid-column:2}.card h3{font-size:23px}.card p{font-size:15px;line-height:1.4}.card .qty{margin-top:8px}
+.band{padding-block:40px}.acts .btn{flex:1 1 auto}.ship .btn{justify-self:stretch!important}#chips{gap:6px}.chips button{padding:0 13px}
+#checks{grid-template-columns:minmax(0,1fr)!important;gap:22px!important}#checks>div{display:grid;grid-template-columns:84px minmax(0,1fr);gap:0 16px}#checks svg{width:84px;height:66px!important;grid-row:1/3;margin:0!important}#checks p{font-size:15px}
+}
+@media(max-width:720px) and (max-height:700px){#caps h1,#caps h2{font-size:26px}#caps p{font-size:15px}#caps article{padding-top:14px;gap:6px}.acts{margin-top:8px}#caps .btn{min-height:44px;padding:0 14px;font-size:15px}}
+</style>
+<button class="btn" id="ask" type="button"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H10l-5 4v-4H4z"/></svg>Ask about dates</button>
+<nav id="bar" aria-label="Quick links"><a href="#story"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7M6 9v11h12V9"/></svg>Home</a><a href="#range"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="14" rx="5" ry="8"/><path d="M12 6c-1-3-4-4-6-3M12 6c1-3 4-4 6-3"/></svg>Dates</a><a href="#arriving"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 14h18l-3 6H6zM6 14V8h5v6M11 10h6v4"/></svg>Arriving</a><a href="#packing"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-5 9 5v9l-9 5-9-5zM3 8l9 5 9-5M12 13v9"/></svg>Packing</a><button type="button" id="ask2"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H10l-5 4v-4H4z"/></svg>Chat</button></nav>
+<section id="chat" role="dialog" aria-label="Chat assistant" hidden><div class="top"><div><b>Quba assistant</b><small>Automated demo chat, sample answers</small></div><button id="shut" type="button" aria-label="Close chat">×</button></div><div id="log" aria-live="polite"></div><form id="say" style="grid-template-columns:none"><input id="q" aria-label="Your question" placeholder="Try: 20 cartons Ajwa" autocomplete="off" enterkeyhint="send" maxlength="300"><button class="btn">Send</button></form></section>
 
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
@@ -121,7 +148,7 @@ const V=[ // id, name, place, texture, text, field, date colour, light, rx, ry
 ['sagai','Sagai','Riyadh region, Saudi Arabia','Dry','Two-tone: a crisp golden tip and a soft brown body.','#bfe6e3','#8d4a20','#eab866',29,55],
 ['khalas','Khalas','Al-Ahsa and the UAE','Semi-dry','Amber and buttery, traditionally served with coffee.','#f7d3c4','#a3581d','#e3a050',31,47],
 ['mabroom','Mabroom','Madinah, Saudi Arabia','Dry','Slim, firm and less sweet. Stores and travels well.','#f9b978','#5a2016','#a65a3c',24,62]];
-const store='rutab-demo-v1';let S={q:{medjool:10},brand:'',col:0,f:{}};
+const store='quba-demo-v1';let S={q:{medjool:10},brand:'',col:0,f:{}};
 try{Object.assign(S,JSON.parse(localStorage.getItem(store)||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem(store,JSON.stringify(S))}catch(e){}};
 let filt='All';
@@ -150,12 +177,55 @@ const m=`Hello, I would like a wholesale price for:\n${r}\n\n${$('who').value}, 
 $('msg').textContent=m;$('wa').href='https://wa.me/?text='+encodeURIComponent(m);$('out').hidden=false;$('cp').textContent='Copy message'};
 $('cp').onclick=()=>navigator.clipboard.writeText($('msg').textContent).then(()=>$('cp').textContent='Copied',()=>$('cp').textContent='Select the text to copy');
 chips();cards();list();box();
+// ---------- chat assistant: fixed answers, edit the RULES list to change them ----------
+const START=['Show varieties','Get a price','Next container','Private label'];
+const names_=()=>V.map(v=>v[1]).join(', ');
+const waLink=()=>'https://wa.me/?text='+encodeURIComponent('Hello, I have a question about wholesale dates.'+(total()?'\nMy list:\n'+V.filter(v=>S.q[v[0]]).map(v=>`- ${v[1]}: ${S.q[v[0]]} cartons`).join('\n'):''));
+const WA={t:'Ask on WhatsApp',wa:1},QUOTE={t:'Finish my quote',go:'quote'};
+const mine=()=>V.filter(v=>S.q[v[0]]).map(v=>`${v[1]}: ${S.q[v[0]]} cartons`).join('\n');
+const RULES=[ // [words to look for, answer, buttons]
+[/diabet|sugar level|pregnan|medicine|health|disease/,()=>'I can help with varieties and orders, but not health advice. Please ask a doctor about that.',START],
+[/retail|one box|single box|for home|personal|1 box/,()=>'We sell wholesale only, by the carton. For a small quantity, a shop that stocks our dates is the better choice.',['Show varieties',WA]],
+[/private|label|my brand|own brand|logo|my name/,()=>'Yes, we can pack under your brand. Type your shop name in the box preview to see how it looks. The minimum run is agreed with you.',[{t:'Try my name on a box',go:'packing'},WA]],
+[/sample|taste|try/,()=>'You can ask for a sample box before ordering in bulk. Tell the sales team which varieties you want to try.',[WA,'Show varieties']],
+[/arriv|next|container|shipment|pre.?book|reserve|ramadan|ramzan|when/,()=>'Three sample shipments are shown on this demo: Ajwa, Safawi and Mabroom from Jeddah, Sukkari and Khudri from Dammam, and Khalas from Jebel Ali. You can reserve cartons before they land. For Ramadan, reserve early.',[{t:'See arriving stock',go:'arriving'},'Get a price']],
+[/minimum|moq|least/,()=>'The minimum order depends on the variety and pack size, so the sales team confirms it with your price.',['Get a price',WA]],
+[/gift|wedding|corporate|premium|best/,()=>'For gift boxes, Medjool and Ajwa are the usual choices: Medjool is large and caramel-like, Ajwa is small and dark.',['10 cartons Medjool','10 cartons Ajwa','Private label']],
+[/sweet|mithai|baker|paste|cake/,()=>'For sweets and baking, look at Khudri for value or Safawi for a darker, chewier date.',['10 cartons Khudri','10 cartons Safawi']],
+[/cheap|budget|value|low(est)? (price|rate)|sasta/,()=>'Khudri is the good-value choice in bulk. Prices change with season and quantity, so ask for today\u2019s rate.',['10 cartons Khudri','Get a price']],
+[/store|storage|fridge|shelf|expir|how long|keep/,()=>'Soft varieties such as Sukkari should be kept chilled. Dry ones such as Mabroom and Sagai store and travel best.',['Show varieties']],
+[/deliver|transport|city|send to|courier/,()=>'Add your delivery city to the quote form and the sales team will confirm transport cost and timing.',[QUOTE,WA]],
+[/licen|certif|paper|document|halal|quality|fssai/,()=>'Food licence, certificate of origin and import clearance are shared with your order. You can ask to see them first.',[{t:'See quality checks',go:'quality'},WA]],
+[/pack|carton size|\bkg\b|weight|box size/,()=>'Sample pack sizes are 5 kg and 10 kg bulk cartons, and 500 g or 1 kg shop boxes.',[{t:'See packing',go:'packing'},'Private label']],
+[/pay|advance|credit|\bupi\b|bank/,()=>'Payment terms are agreed with the sales team when they confirm your price.',[WA]],
+[/my list|my quote|my order|basket|cart$/,()=>total()?'Your list so far:\n'+mine():'Your list is empty. Tell me something like \u201c20 cartons Ajwa\u201d.',()=>total()?[QUOTE,'Show varieties']:['Show varieties']],
+[/price|rate|cost|quote|how much|kitna|bhav|daam/,()=>total()?'Prices change with season and quantity. Your list so far:\n'+mine()+'\nFinish the form and I\u2019ll prepare your message.':'Prices change with season and quantity. Tell me the variety and cartons, for example \u201c20 cartons Ajwa\u201d.',()=>total()?[QUOTE,'Show varieties']:['10 cartons Ajwa','10 cartons Medjool','Show varieties']],
+[/variet|type|which dates|what dates|stock|products|khajoor|khajur/,()=>'We have '+names_()+'. Which one would you like to know about?',()=>V.slice(0,5).map(v=>v[1]).concat({t:'See all',go:'range'})],
+[/human|person|call|phone|number|whatsapp|talk|sales|contact/,()=>'You can continue with the sales team on WhatsApp. In this demo, WhatsApp will ask you who to send it to.',[WA]],
+[/thank|shukri|great|ok\b/,()=>'You\u2019re welcome. Anything else?',START],
+[/\b(hi|hello|hey|salam|salaam|assalam|namaste)\b/,()=>'Hello! What are you looking for today?',START]];
+const alias={ajwah:'ajwa',medjoul:'medjool',majdool:'medjool',mejdool:'medjool',sukari:'sukkari',sukkary:'sukkari',safavi:'safawi',kudri:'khudri',saghai:'sagai',khalaas:'khalas',mabrum:'mabroom'};
+const answer=raw=>{let m=raw.toLowerCase();for(const a in alias)m=m.replace(new RegExp('\\b'+a+'\\b','g'),alias[a]);
+const hit=V.filter(v=>m.includes(v[0]));
+if(hit.length&&/remove|delete|cancel/.test(m)){hit.forEach(v=>set(v[0],0));return['Removed '+hit.map(v=>v[1]).join(' and ')+'.',total()?[QUOTE,'Show varieties']:START]}
+const add=[];for(const v of hit){const a=m.match(new RegExp('(\\d{1,4})\\s*(?:cartons?|boxes|box|ctn|x)?\\s*(?:of\\s+)?'+v[0]))||m.match(new RegExp(v[0]+'\\s*[-:x]?\\s*(\\d{1,4})(?!\\s*(?:kg|g)\\b)'));if(a&&+a[1])add.push([v,+a[1]])}
+if(add.length){add.forEach(([v,n])=>set(v[0],(S.q[v[0]]||0)+n));return['Added '+add.map(([v,n])=>`${n} cartons of ${v[1]}`).join(' and ')+'. Your list is now:\n'+mine(),[QUOTE,'Show varieties','Next container']]}
+const rule=RULES.find(x=>x[0].test(m));
+if(hit.length&&!(rule&&/arriv|sample|label/.test(m)))return[hit.map(v=>`${v[1]}: ${v[4]} ${v[3]}, from ${v[2]}.`).join('\n\n'),hit.slice(0,2).map(v=>'10 cartons '+v[1]).concat('Get a price')];
+if(rule)return[rule[1](),typeof rule[2]=='function'?rule[2]():rule[2]];
+return['I don\u2019t have an answer for that. The sales team can help on WhatsApp, or pick one of these.',[WA,...START.slice(0,3)]]};
+const put=(t,me)=>{const e=document.createElement('p');if(me)e.className='me';e.textContent=t;$('log').append(e);return e};
+const bot=([t,o])=>{$('log').querySelectorAll('.opts').forEach(e=>e.remove());const e=put(t),d=document.createElement('div');d.className='opts';for(const x of o||[]){const b=document.createElement(x.wa?'a':'button');b.textContent=x.t||x;if(x.wa){b.href=waLink();b.target='_blank';b.rel='noopener'}else{b.type='button';b.onclick=()=>x.go?(shut(),$(x.go).scrollIntoView()):talk(x)}d.append(b)}$('log').append(d);$('log').scrollTop=Math.min($('log').scrollHeight,e.offsetTop-$('log').offsetTop-90)};
+const talk=t=>{put(t,1);bot(answer(t))};
+let from;const open=e=>{from=e.currentTarget;$('chat').hidden=false;if(!$('log').children.length)bot(['Hello! I can help you choose dates, build your quote list or check arriving stock. What do you need?',START]);(innerWidth>720?$('q'):$('shut')).focus()},shut=()=>{$('chat').hidden=true;from?.focus({preventScroll:true})};
+$('ask').onclick=$('ask2').onclick=open;$('shut').onclick=shut;addEventListener('keydown',e=>{if(e.key=='Escape'&&!$('chat').hidden)shut()});
+$('say').onsubmit=e=>{e.preventDefault();const t=$('q').value.trim();if(t){$('q').value='';talk(t)}};
 
 // ---------- scroll story: one wide world, ground at y=0, camera follows the container ----------
 const cv=$('c'),g=cv.getContext('2d'),story=$('story'),stage=$('stage'),calm=matchMedia('(prefers-reduced-motion:reduce)');
 const names=['Grove','Port','Sea','Arrival','Sorting','Packing','Delivery'],cut=[0,.11,.3,.51,.665,.8,.9,1],stop=[0,.19,.4,.6,.745,.86,.965];
 $('steps').innerHTML=names.map((n,i)=>`<button data-k="${i}" aria-label="${n}"><span>${n}</span></button>`).join('');
-$('steps').onclick=e=>{const b=e.target.closest('button');if(b)scrollTo({top:story.offsetTop+stop[b.dataset.k]*(story.offsetHeight-innerHeight)})};
+$('steps').onclick=e=>{const b=e.target.closest('button');if(b)scrollTo({top:story.offsetTop+stop[b.dataset.k]*(story.offsetHeight-stage.offsetHeight)})};
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),mix=(a,b,t)=>a+(b-a)*t,sm=t=>t*t*(3-2*t),seg=(p,a,b)=>sm(cl((p-a)/(b-a)));
 const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mc=(a,b,t)=>{a=hex(a);b=hex(b);return`rgb(${a.map((v,i)=>Math.round(mix(v,b[i],t)))})`};
 const key=(K,x)=>{let i=0;while(i<K.length-2&&x>K[i+1][0])i++;const t=sm(cl((x-K[i][0])/(K[i+1][0]-K[i][0])));return j=>mc(K[i][j],K[i+1][j],t)};
@@ -166,7 +236,7 @@ P=(c,...a)=>{g.fillStyle=c;g.beginPath();for(let i=0;i<a.length;i+=2)g.lineTo(a[
 L=(c,w,...a)=>{g.strokeStyle=c;g.lineWidth=w;g.beginPath();for(let i=0;i<a.length;i+=2)g.lineTo(a[i],a[i+1]);g.stroke()},
 T=(t,x,y,z,c,al='center')=>{g.fillStyle=c;g.font=`700 ${z}px "Reem Kufi",Figtree,sans-serif`;g.textAlign=al;g.fillText(t,x,y)},
 E=(x,y,a,b,r,c)=>{g.fillStyle=c;g.beginPath();g.ellipse(x,y,a,b,r,0,7);g.fill()};
-const size=()=>{W=stage.clientWidth;H=stage.clientHeight;dpr=Math.min(devicePixelRatio||1,W<800?2:1.5);cv.width=W*dpr;cv.height=H*dpr;G=H-Math.max(H*.38,W<720?322:278);s=Math.min((G-60)/540,W/(W<720?640:1150));stage.style.setProperty('--g',G+'px')};
+const size=()=>{W=stage.clientWidth;H=stage.clientHeight;dpr=Math.min(devicePixelRatio||1,W<800?2:1.5);cv.width=W*dpr;cv.height=H*dpr;G=H-(W<=720?(H<700?344:376):Math.max(H*.38,278));s=Math.min((G-60)/540,W/(W<720?640:1150));stage.style.setProperty('--g',G+'px')};
 const palm=(x,h,k,t)=>{g.save();g.translate(x,0);g.scale(k,1*k);const sw=Math.sin(t*.8+x)*5;
 g.strokeStyle='#6b2f1c';g.lineWidth=17;g.lineCap='round';g.beginPath();g.moveTo(0,4);g.quadraticCurveTo(18,-h*.5,sw,-h);g.stroke();
 g.strokeStyle='#a0552f';g.lineWidth=4;g.beginPath();g.moveTo(-5,0);g.quadraticCurveTo(12,-h*.5,sw-5,-h);g.stroke();
@@ -187,8 +257,8 @@ for(const w of[-128,-82,-36,130,232])wheel(x+w,a)};
 const ship=(x,t,load)=>{const b=Math.sin(t*1.1)*5;g.save();g.translate(x,b);
 for(const[i,j,c,d]of[[-1,0,'#0d6c73','#0a565c'],[-1,1,'#f0a848','#d58c30'],[1,0,'#f3e3d3','#dcc7b3'],[-1,2,'#7a3216','#642610']])cont(i*340,-70-j*128,c,d);
 R(-660,-330,120,262,'#fff6ee');R(-672,-344,146,18,'#d63a1e');for(let j=0;j<4;j++)for(let i=0;i<3;i++)R(-648+i*34,-310+j*52,24,24,'#0d6c73');R(-630,-400,40,58,'#2b0f12');R(-630,-386,40,14,'#d63a1e');
-if(load)cont(0,-70,undefined,undefined,'RUTAB HOUSE');
-P('#2b0f12',-700,-74,640,-74,760,-112,690,60,-660,60);P('#d63a1e',-672,32,702,32,690,60,-660,60);R(-700,-74,1342,7,'#fff6ee');T('RUTAB HOUSE',440,-12,42,'#fff6ee');g.restore();return b};
+if(load)cont(0,-70,undefined,undefined,'QUBA DATES');
+P('#2b0f12',-700,-74,640,-74,760,-112,690,60,-660,60);P('#d63a1e',-672,32,702,32,690,60,-660,60);R(-700,-74,1342,7,'#fff6ee');T('QUBA DATES',440,-12,42,'#fff6ee');g.restore();return b};
 const crane=(x,a,b,tx,hy,hold)=>{const c='#f0a848',d='#c77d22';for(const l of[x-110,x+110]){R(l-11,-470,22,470,c);R(l+4,-470,7,470,d)}L(d,9,x-106,-200,x+106,-460);R(x-121,-215,242,15,c);R(a,-488,b-a,24,c);R(a,-470,b-a,6,d);L(d,5,a+30,-488,x,-590,b-30,-488);R(x-9,-590,18,104,c);R(x-60,-462,66,42,'#0d6c73');R(x-50,-452,38,20,'#bfe6e3');
 R(tx-36,-464,72,15,'#2b0f12');L('#2b0f12',3,tx-28,-450,tx-100,hy-12);L('#2b0f12',3,tx+28,-450,tx+100,hy-12);R(tx-140,hy-13,280,12,'#2b0f12')};
 // sorting hall
@@ -247,12 +317,12 @@ if(vis(8000,11500))hall(t,p);
 if(b>11500){shop(11620,330,430,'#e9a07e','#d63a1e','Sweet maker');shop(11970,390,330,'#7fc4bf','#0d6c73','Wholesale market');shop(12380,320,480,'#f0c473','#7a3216','Hotel kitchen');shop(12720,360,350,'#e9a07e','#0d6c73','Supermarket');shop(13100,360,440,'#7fc4bf','#d63a1e','Gift boxes')}
 if(vis(tA-200,tA+300)){truck(tA,'#0d6c73','#0a565c')}
 if(p>.49&&vis(tB-200,tB+300))truck(tB,'#0d6c73','#0a565c');
-if(on!='ship')cont(x,y,undefined,undefined,'RUTAB HOUSE',p<.1?1-seg(p,.04,.08):seg(p,.655,.69));
+if(on!='ship')cont(x,y,undefined,undefined,'QUBA DATES',p<.1?1-seg(p,.04,.08):seg(p,.655,.69));
 if(p>.66&&vis(8380,8920)){belt(8390,-104,8900,-364,t);for(let d=(t*62)%16;d<560;d+=16){const[q,r]=onPath(d),k=Math.round((d-(t*62)%16)/16)-Math.floor(t*62/16),c=DC[((k*7+Math.floor(k/5)*3)%5+5)%5];E(q,r-1,c[3],c[2],-.47,c[1])}R(8886,-500,30,190,'#0d6c73')}
-if(p>.86){const u=11640+seg(p,.9,1)*700;truck(u,'#d63a1e','#a52a14');const l=u-CW/2;R(l,-46-CH-14,CW,CH+14,'#fff6ee');R(l,-72,CW,12,'#d63a1e');T('RUTAB HOUSE',u,-108,39,'#2b0f12');E(u-126,-160,9,14,.5,'#7a3216')}
+if(p>.86){const u=11640+seg(p,.9,1)*700;truck(u,'#d63a1e','#a52a14');const l=u-CW/2;R(l,-46-CH-14,CW,CH+14,'#fff6ee');R(l,-72,CW,12,'#d63a1e');T('QUBA DATES',u,-108,39,'#2b0f12');E(u-126,-160,9,14,.5,'#7a3216')}
 };
 let cur=-1,act=-1,clock=0,last=0,seen=true,dirty=true;
-const target=()=>cl((scrollY-story.offsetTop)/(story.offsetHeight-innerHeight));
+const target=()=>cl((scrollY-story.offsetTop)/(story.offsetHeight-stage.offsetHeight));
 const frame=now=>{const dt=Math.min(.05,(now-last)/1e3||0);last=now;if(seen){const q=target();if(cur<0||calm.matches)dirty=dirty||cur!=q,cur=q;else cur+=(q-cur)*(1-Math.exp(-dt*9));if(!calm.matches)clock+=dt;if(!calm.matches||dirty){draw(cur,clock+20);dirty=false}
 let i=0;while(i<6&&cur>=cut[i+1])i++;[...$('steps').children].forEach((e,j)=>e.style.setProperty('--f',cl((cur-cut[j])/(cut[j+1]-cut[j]))*100+'%'));
 if(i!=act){act=i;[...$('caps').children].forEach((e,j)=>e.classList.toggle('on',j==i));[...$('steps').children].forEach((e,j)=>{e.classList.toggle('on',j==i);j==i?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')})}}
