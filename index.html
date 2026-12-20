@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wholesale dates website demo</title>
+<meta name="claude:search" content="A demo homepage for a wholesale dates importer. Scrolling moves one red container from a palm grove, across the sea, into a sorting hall and out to buyers. Below it are a product range with a quote basket, arriving containers, a private-label box preview and a WhatsApp quote builder. Scrollytelling landing page, B2B catalogue site.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light;--earth:#2b0f12;--red:#d63a1e;--sky:#f9b978;--pink:#f7d3c4;--sea:#07434b;--pale:#fff6ee;--ink:#2b0f12}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--pale);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Reem Kufi",Figtree,sans-serif;line-height:1.06;margin:0;text-wrap:balance}
+h1,h2{font-size:clamp(32px,4.2vw,52px);font-weight:700}h3{font-size:25px}p{margin:0;max-width:62ch}
+.band{padding:clamp(44px,6vw,88px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border:0;border-radius:8px;background:var(--red);color:#fff;font:600 16px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:var(--pale);color:var(--ink)}.btn:hover{filter:brightness(1.1)}
+:focus-visible{outline:3px solid #1b8a8f;outline-offset:2px}.note{font-size:14px;opacity:.8}
+input,select{width:100%;min-height:46px;padding:0 12px;border:1.5px solid #2b0f1266;border-radius:8px;background:#fff;color:var(--ink);font:16px Figtree,sans-serif}
+label{font-weight:600;font-size:15px;display:grid;gap:5px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:var(--earth);color:var(--pale);display:flex;align-items:center;gap:8px 22px;height:60px;padding:0 max(2.5vw,16px)}
+header b{font:700 23px "Reem Kufi",sans-serif;margin-right:auto;white-space:nowrap}
+header a:not(.btn){color:inherit;text-decoration:none;padding:12px 0}header a:not(.btn):hover{text-decoration:underline}
+header .btn{min-height:44px;padding:0 15px;white-space:nowrap}
+@media(max-width:860px){header a:not(.btn){display:none}}
+#story{height:780vh;margin-top:-60px;position:relative}
+#stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--earth);color:var(--pale)}
+#stage canvas{position:absolute;inset:0;width:100%;height:100%}
+#caps article{position:absolute;left:0;right:0;top:var(--g);padding:26px max(5vw,16px) 0;display:grid;grid-template-columns:1.1fr 1fr;gap:14px 5vw;align-items:start;opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+#caps article.on{opacity:1;visibility:visible}
+#caps p{font-size:17px}.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+#steps{align-items:flex-start;position:absolute;left:max(5vw,16px);right:max(5vw,16px);bottom:8px;display:flex;gap:6px}
+#steps button{flex:1;min-height:44px;background:none;border:0;color:inherit;font:500 14px Figtree,sans-serif;text-align:left;padding:0;cursor:pointer;opacity:.75}
+#steps button::before{content:"";display:block;height:4px;border-radius:2px;margin-bottom:6px;background:linear-gradient(90deg,var(--pale) var(--f,0%),#ffffff40 var(--f,0%))}
+#steps .on{opacity:1;font-weight:700}
+@media(max-width:720px){#caps article{grid-template-columns:minmax(0,1fr);padding-top:18px;gap:9px}#caps h1,#caps h2{font-size:30px}#caps p{font-size:16px;line-height:1.42}.acts{margin-top:11px}#steps span{display:none}#steps button.on span{display:block;white-space:nowrap}}
+</style>
+<header><b>Rutab House</b><a href="#range">Dates</a><a href="#arriving">Arriving</a><a href="#packing">Packing</a><a href="#quality">Quality</a><a class="btn" href="#quote">Get price&nbsp;<span id="n"></span></a></header>
+
+<section id="story" aria-label="How dates travel from the grove to your shop"><div id="stage">
+<canvas id="c" role="img" aria-label="Illustration: a red container travels from a palm grove by truck and ship to a sorting hall, where mixed dates are separated by variety and packed into cartons"></canvas>
+<div id="caps">
+<article class="on"><h1>Gulf dates by the container, sorted for your shelves</h1><div><p>We buy whole containers in Saudi Arabia and the Gulf, sort every variety in our own hall, and sell packed cartons to wholesale buyers.</p><div class="acts"><a class="btn" href="#range">See the dates</a><a class="btn alt" href="#quote">Get wholesale price</a></div></div></article>
+<article><h2>The container is sealed and sent to port</h2><p>We take the complete load, not a share of someone else's. One lot, one origin, one set of papers from the start.</p></article>
+<article><h2>One sea crossing, straight to us</h2><p>No trader in between. Regular buyers can reserve cartons while the container is still on the water.</p></article>
+<article><h2>It lands, clears and comes to our hall</h2><p>The container is opened at our own working space, and the load is checked before anything is sorted.</p></article>
+<article><h2>Mixed dates go in. Single varieties come out.</h2><p>Every date is separated by type, then by size and condition. You buy one clean variety per carton, with no mixed fillers.</p></article>
+<article><h2>Packed for wholesale, or under your name</h2><p>Bulk cartons for traders and sweet makers, retail boxes for shops, and private label if you want your own brand on the lid.</p></article>
+<article><h2>Out to wholesalers, shops and kitchens</h2><div><p>Choose your varieties, tell us how many cartons, and we reply with today's price.</p><div class="acts"><a class="btn" href="#range">Choose your dates</a></div></div></article>
+</div><nav id="steps" aria-label="Story steps"></nav></div></section>
+
+<style>
+#range{background:var(--red);color:#fff}#range .in{display:grid;grid-template-columns:1.1fr 1fr;gap:16px 5vw;align-items:end}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.chips button{min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid #fff;background:none;color:#fff;font:600 15px Figtree,sans-serif;cursor:pointer}.chips [aria-pressed=true]{background:#fff;color:var(--ink)}
+#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{padding:22px 24px 26px;display:flex;flex-direction:column;gap:8px}.card svg{width:100%;height:190px}.card p{font-size:16px;flex:1}
+.card small{font-size:14px;font-weight:600}
+.qty{display:flex;gap:8px;align-items:center;margin-top:6px}.qty button{min-height:44px;border:0;border-radius:8px;font:600 16px Figtree,sans-serif;cursor:pointer;background:var(--earth);color:var(--pale);min-width:44px;padding:0 18px}.qty output{font-weight:700;min-width:92px;text-align:center}
+@media(max-width:720px){#range .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="range" class="band"><div class="in"><h2>Pick your varieties</h2><div><p>Add cartons to your quote list. Prices move with the season and the quantity, so we confirm them when you ask.</p><div class="chips" id="chips"></div></div></div></section>
+<div id="cards"></div>
+
+<style>
+#arriving{background:var(--sea);color:#f1fbfa}
+.ship{display:grid;grid-template-columns:1.1fr 2fr auto;gap:10px 32px;align-items:center;padding:22px 0;border-top:1px solid #ffffff40}
+.ship p{font-size:15px}.track{height:10px;border-radius:5px;background:#ffffff2b;position:relative;margin:8px 12px 12px 0}
+.track i{position:absolute;inset:0 auto 0 0;border-radius:5px;background:#7fd6d0}.track b{position:absolute;top:-6px;width:38px;height:22px;margin-left:-19px;border-radius:3px;background:repeating-linear-gradient(90deg,#d63a1e 0 4px,#b52c14 4px 6px)}
+.ends{display:flex;justify-content:space-between;font-size:14px}
+@media(max-width:800px){.ship{grid-template-columns:minmax(0,1fr)}.ship .btn{justify-self:start}}
+</style>
+<section id="arriving" class="band"><div class="in"><h2>Reserve from the next container</h2><p style="margin:12px 0 26px">Book before it lands and your cartons are set aside as soon as they are sorted. Ramadan stock is worth reserving early. <span class="note">Sample shipments shown.</span></p><div id="ships"></div></div></section>
+
+<style>
+#packing{background:var(--sky)}#packing .in{display:grid;grid-template-columns:1fr 1.15fr;gap:32px 6vw;align-items:center}
+#box{width:100%;display:block}.ctl{display:grid;gap:16px;margin:22px 0}.sw{display:flex;gap:10px}.sw button{width:46px;height:46px;border-radius:50%;border:3px solid var(--sky);box-shadow:0 0 0 2px #2b0f1244;cursor:pointer}.sw [aria-pressed=true]{box-shadow:0 0 0 3px var(--ink)}
+dl{margin:0}dl div{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-top:1px solid #2b0f1255}dt{font-weight:700}dd{margin:0;text-align:right}
+@media(max-width:800px){#packing .in{grid-template-columns:minmax(0,1fr)}#box{order:-1}}
+</style>
+<section id="packing" class="band"><div class="in"><div><h2>Put your name on the box</h2><p style="margin-top:12px">Type your shop's name to see it on a private-label gift box.</p>
+<div class="ctl"><label for="brand">Your brand name<input id="brand" maxlength="18" placeholder="Your shop name" autocomplete="off"></label><div class="sw" id="sw" role="group" aria-label="Box colour"></div></div>
+<dl><div><dt>Bulk carton</dt><dd>5 kg or 10 kg, one variety</dd></div><div><dt>Shop box</dt><dd>500 g or 1 kg, ready for shelves</dd></div><div><dt>Private label</dt><dd>Your design, agreed minimum run</dd></div></dl><p class="note">Sample pack sizes, to be confirmed.</p></div>
+<svg id="box" viewBox="0 0 640 480" role="img" aria-label="Preview of a private-label date box"></svg></div></section>
+
+<style>
+#quality{background:var(--pink)}#checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:30px 36px;margin-top:32px}#checks svg{height:92px;display:block;margin-bottom:12px}
+</style>
+<section id="quality" class="band"><div class="in"><h2>Check the lot before you commit</h2><div id="checks">
+<div><svg viewBox="0 0 120 92"><rect x="8" y="22" width="104" height="62" rx="6" fill="#8a4b25"/><rect x="16" y="30" width="88" height="46" fill="#5b2a14"/><g fill="#c98336"><ellipse cx="34" cy="53" rx="11" ry="17"/><ellipse cx="60" cy="53" rx="11" ry="17" fill="#3a1410"/><ellipse cx="86" cy="53" rx="11" ry="17" fill="#8c3a1c"/></g></svg><h3>Ask for a sample box</h3><p>Taste and inspect the varieties you want before ordering in bulk.</p></div>
+<div><svg viewBox="0 0 120 92"><path d="M22 6h58l18 18v62H22z" fill="#fff"/><path d="M80 6v18h18z" fill="#e3b7a4"/><path d="M34 38h50M34 50h50M34 62h30" stroke="#2b0f12" stroke-width="4"/><circle cx="84" cy="70" r="13" fill="#d63a1e"/></svg><h3>See the papers</h3><p>Food licence, certificate of origin and import clearance, shared with your order.</p></div>
+<div><svg viewBox="0 0 120 92"><rect x="10" y="30" width="100" height="54" rx="4" fill="#c98a52"/><rect x="50" y="30" width="20" height="54" fill="#e8bd8a"/><rect x="18" y="46" width="28" height="26" fill="#fff"/><path d="M22 51v16M27 51v16M31 51v16M37 51v16M41 51v16" stroke="#2b0f12" stroke-width="2.5"/><path d="M10 30l10-18h80l10 18z" fill="#a96c38"/></svg><h3>Trace the carton</h3><p>A lot number on each carton links it to its container and packing day.</p></div>
+<div><svg viewBox="0 0 120 92"><rect x="14" y="8" width="92" height="78" rx="6" fill="#0d6c73"/><rect x="24" y="18" width="72" height="68" fill="#bfe6e3"/><rect x="32" y="56" width="26" height="30" fill="#c98a52"/><rect x="62" y="56" width="26" height="30" fill="#b57640"/><rect x="47" y="26" width="26" height="28" fill="#c98a52"/></svg><h3>Stored cool and dry</h3><p>Soft varieties are kept chilled until the day they are sent to you.</p></div>
+</div><p class="note" style="margin-top:26px">Sample wording. Each point goes live only after the business confirms it.</p></div></section>
+
+<style>
+#quote{background:var(--earth);color:var(--pale)}#quote .in{display:grid;grid-template-columns:1fr 1fr;gap:36px 6vw;align-items:start}
+#list{margin:20px 0 0;padding:0;list-style:none}#list li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-top:1px solid #ffffff38}#list button{min-height:44px;background:none;border:0;color:inherit;text-decoration:underline;font:500 15px Figtree,sans-serif;cursor:pointer}
+form{display:grid;grid-template-columns:1fr 1fr;gap:16px}form .w{grid-column:1/-1}form label{color:var(--pale)}
+#msg{background:#fff;color:var(--ink);padding:16px;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Figtree,sans-serif;margin:0}
+#out:not([hidden]){display:grid;gap:12px}
+footer{background:var(--red);color:#fff;padding:26px max(5vw,16px);display:flex;flex-wrap:wrap;gap:8px 30px;justify-content:space-between}footer b{font:700 22px "Reem Kufi",sans-serif}
+@media(max-width:800px){#quote .in{grid-template-columns:minmax(0,1fr)}}@media(max-width:460px){form{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="quote" class="band"><div class="in"><div><h2>Get today's wholesale price</h2><p style="margin-top:12px">Your list becomes a ready WhatsApp message. Wholesale orders only.</p><ul id="list"></ul></div>
+<div><form id="f"><label for="who">Your name<input id="who" required autocomplete="name"></label><label for="biz">Business name<input id="biz" required autocomplete="organization"></label><label for="city">Delivery city<input id="city" required autocomplete="address-level2"></label><label for="kind">You are a<select id="kind"><option>Wholesaler</option><option>Shop or supermarket</option><option>Sweet maker or bakery</option><option>Hotel or caterer</option><option>Gift box company</option></select></label><button class="btn w">Prepare my message</button></form>
+<div id="out" hidden style="margin-top:18px"><pre id="msg"></pre><div class="acts" style="margin:0"><a class="btn" id="wa" target="_blank" rel="noopener">Open in WhatsApp</a><button class="btn alt" id="cp" type="button">Copy message</button></div><p class="note">Demo: WhatsApp will ask who to send it to. The live site will go straight to the sales number.</p></div></div></div></section>
+<footer><b>Rutab House</b><span>Importer, sorter and packer of Gulf dates</span><span>Demo website. Brand name and details are placeholders.</span></footer>
+
+<script>{
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+// ---------- catalogue ----------
+const V=[ // id, name, place, texture, text, field, date colour, light, rx, ry
+['ajwa','Ajwa','Madinah, Saudi Arabia','Soft','Small, round and nearly black, with a mild prune-like sweetness.','#f7d3c4','#2a1013','#6b3a3a',34,43],
+['medjool','Medjool','Tabuk, Saudi Arabia','Soft','Large and fleshy with a caramel taste. The gift-box favourite.','#f9b978','#7a3216','#c8743a',37,62],
+['sukkari','Sukkari','Qassim, Saudi Arabia','Soft','Golden, very sweet and melting. Keep it cool.','#fff0c9','#c07f2a','#f0c473',36,48],
+['safawi','Safawi','Madinah, Saudi Arabia','Semi-dry','Long, dark and chewy. A steady everyday seller.','#bfe6e3','#35151a','#7c4340',28,58],
+['khudri','Khudri','Riyadh region, Saudi Arabia','Semi-dry','Red-brown with loose, flaky skin. Good value in bulk.','#fff0c9','#6e2a1a','#b4623c',30,54],
+['sagai','Sagai','Riyadh region, Saudi Arabia','Dry','Two-tone: a crisp golden tip and a soft brown body.','#bfe6e3','#8d4a20','#eab866',29,55],
+['khalas','Khalas','Al-Ahsa and the UAE','Semi-dry','Amber and buttery, traditionally served with coffee.','#f7d3c4','#a3581d','#e3a050',31,47],
+['mabroom','Mabroom','Madinah, Saudi Arabia','Dry','Slim, firm and less sweet. Stores and travels well.','#f9b978','#5a2016','#a65a3c',24,62]];
+const store='rutab-demo-v1';let S={q:{medjool:10},brand:'',col:0,f:{}};
+try{Object.assign(S,JSON.parse(localStorage.getItem(store)||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem(store,JSON.stringify(S))}catch(e){}};
+let filt='All';
+const fruit=(v,x,y,r,k)=>{const[rx,ry]=[v[8],v[9]],id=v[0];return`<g transform="translate(${x} ${y}) rotate(${r}) scale(${k})"><ellipse rx="${rx}" ry="${ry}" fill="url(#g-${id})"/><g fill="none" stroke="#1d080a" stroke-opacity=".32" stroke-width="2.2" stroke-linecap="round"><path d="M${-rx*.5} ${-ry*.55}Q${-rx*.8} 0 ${-rx*.42} ${ry*.6}M${-rx*.1} ${-ry*.68}Q${-rx*.3} ${ry*.1} 0 ${ry*.7}M${rx*.35} ${-ry*.55}Q${rx*.2} 0 ${rx*.45} ${ry*.5}"/></g><path d="M${-rx*.55} ${-ry*.45}Q${-rx*.82} ${-ry*.1} ${-rx*.68} ${ry*.25}" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="5" stroke-linecap="round"/><path d="M-9 ${-ry+3}Q0 ${-ry-9} 9 ${-ry+3}Q0 ${-ry+9} -9 ${-ry+3}" fill="#d9a35e"/></g>`};
+const cards=()=>{$('cards').innerHTML=V.filter(v=>filt=='All'||v[3]==filt).map(v=>{const q=S.q[v[0]]||0;return`<article class="card" style="background:${v[5]}"><svg viewBox="0 0 300 190" aria-hidden="true"><defs><linearGradient id="g-${v[0]}" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="${v[7]}"/><stop offset=".62" stop-color="${v[6]}"/></linearGradient></defs><ellipse cx="150" cy="166" rx="122" ry="13" fill="#2b0f12" opacity=".16"/>${fruit(v,78,112,-58,1.08)}${fruit(v,222,114,64,1.08)}${fruit(v,150,92,14,1.28)}</svg><h3>${v[1]}</h3><small>${v[2]} · ${v[3]}</small><p>${v[4]}</p><div class="qty">${q?`<button data-a="-5" data-i="${v[0]}" aria-label="5 fewer cartons of ${v[1]}">−</button><output>${q} cartons</output><button data-a="5" data-i="${v[0]}" aria-label="5 more cartons of ${v[1]}">+</button>`:`<button data-a="5" data-i="${v[0]}">Add 5 cartons</button>`}</div></article>`}).join('')};
+const total=()=>Object.values(S.q).reduce((a,b)=>a+b,0);
+const list=()=>{const r=V.filter(v=>S.q[v[0]]);$('list').innerHTML=r.map(v=>`<li><span><b>${v[1]}</b>, ${S.q[v[0]]} cartons</span><button data-i="${v[0]}">Remove</button></li>`).join('')||'<li>Your list is empty. Add cartons from the dates above.</li>';$('n').textContent=total()?`(${total()})`:''};
+const set=(i,n)=>{if(n>0)S.q[i]=n;else delete S.q[i];save();cards();list();$('out').hidden=true};
+$('cards').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=b.dataset.i,a=+b.dataset.a;set(i,(S.q[i]||0)+a);($('cards').querySelector(`[data-i="${i}"][data-a="${a}"]`)||$('cards').querySelector(`[data-i="${i}"]`))?.focus()};
+$('list').onclick=e=>{const i=e.target.dataset.i;if(i)set(i,0)};
+const chips=()=>$('chips').innerHTML=['All','Soft','Semi-dry','Dry'].map(x=>`<button aria-pressed="${x==filt}">${x}</button>`).join('');
+$('chips').onclick=e=>{if(e.target.tagName=='BUTTON'){filt=e.target.textContent;chips();cards()}};
+$('ships').innerHTML=[['Ajwa, Safawi and Mabroom','From Jeddah',72,'At sea','ajwa'],['Sukkari and Khudri','From Dammam',38,'At sea','sukkari'],['Khalas','From Jebel Ali',8,'Loading at port','khalas']].map(s=>`<div class="ship"><div><h3>${s[0]}</h3><p>${s[1]}</p></div><div><div class="track"><i style="width:${s[2]}%"></i><b style="left:${s[2]}%"></b></div><div class="ends"><span>${s[3]}</span><span>Our hall</span></div></div><button class="btn" data-i="${s[4]}">Reserve 10 cartons</button></div>`).join('');
+$('ships').onclick=e=>{const i=e.target.dataset.i;if(i){set(i,(S.q[i]||0)+10);e.target.textContent='Added to your list'}};
+// ---------- private label ----------
+const C=[['#0d6c73','#f9d9a0','Teal'],['#d63a1e','#fff0d8','Red'],['#2b0f12','#f0c473','Date brown'],['#fff6ee','#7a3216','Cream']];
+const box=()=>{const[a,b]=C[S.col],n=esc(S.brand||'Your shop name'),L=(S.brand||'Your shop name').length,v=V[1];
+$('sw').innerHTML=C.map((c,i)=>`<button type="button" data-c="${i}" style="background:${c[0]}" aria-label="${c[2]}" aria-pressed="${i==S.col}"></button>`).join('');
+$('box').innerHTML=`<defs><linearGradient id="g-medjoolx" x1="0" y1="0" x2="1" y2=".6"><stop stop-color="#c8743a"/><stop offset=".6" stop-color="#7a3216"/></linearGradient></defs><path d="M60 430L590 430L640 462L120 462Z" fill="#2b0f12" opacity=".2"/><path d="M50 120L110 70H590L550 120Z" fill="${a}"/><path d="M50 120L110 70H590L550 120Z" fill="#fff" opacity=".22"/><path d="M550 120L590 70V380L550 436Z" fill="${a}"/><path d="M550 120L590 70V380L550 436Z" fill="#000" opacity=".28"/><rect x="50" y="120" width="500" height="316" fill="${a}"/><rect x="66" y="136" width="468" height="284" fill="none" stroke="${b}" stroke-width="3"/><text x="300" y="204" text-anchor="middle" fill="${b}" font-family="Reem Kufi,sans-serif" font-weight="700" font-size="${Math.min(54,740/L)}">${n}</text><text x="300" y="240" text-anchor="middle" fill="${b}" font-family="Figtree,sans-serif" font-size="20">Medjool dates, 1 kg</text><clipPath id="win"><rect x="96" y="262" width="408" height="136" rx="68"/></clipPath><rect x="96" y="262" width="408" height="136" rx="68" fill="#3a1410"/><g clip-path="url(#win)">${[0,1,2,3,4,5,6].map(i=>fruit(v,112+i*63,330+(i%2?9:-7),i%2?14:-12,1.05)).join('').replaceAll('g-medjool','g-medjoolx')}</g><rect x="96" y="262" width="408" height="136" rx="68" fill="none" stroke="${b}" stroke-width="4"/>`};
+$('brand').value=S.brand;$('brand').oninput=e=>{S.brand=e.target.value;save();box()};
+$('sw').onclick=e=>{const c=e.target.dataset.c;if(c){S.col=+c;save();box();$('sw').children[c].focus()}};
+// ---------- quote ----------
+for(const i of['who','biz','city','kind']){if(S.f[i])$(i).value=S.f[i];$(i).oninput=()=>{S.f[i]=$(i).value;save();$('out').hidden=true}}
+$('f').onsubmit=e=>{e.preventDefault();const r=V.filter(v=>S.q[v[0]]).map(v=>`- ${v[1]}: ${S.q[v[0]]} cartons`).join('\n')||'- Please send your full price list';
+const m=`Hello, I would like a wholesale price for:\n${r}\n\n${$('who').value}, ${$('biz').value} (${$('kind').value})\nDelivery to: ${$('city').value}`;
+$('msg').textContent=m;$('wa').href='https://wa.me/?text='+encodeURIComponent(m);$('out').hidden=false;$('cp').textContent='Copy message'};
+$('cp').onclick=()=>navigator.clipboard.writeText($('msg').textContent).then(()=>$('cp').textContent='Copied',()=>$('cp').textContent='Select the text to copy');
+chips();cards();list();box();
+
+// ---------- scroll story: one wide world, ground at y=0, camera follows the container ----------
+const cv=$('c'),g=cv.getContext('2d'),story=$('story'),stage=$('stage'),calm=matchMedia('(prefers-reduced-motion:reduce)');
+const names=['Grove','Port','Sea','Arrival','Sorting','Packing','Delivery'],cut=[0,.11,.3,.51,.665,.8,.9,1],stop=[0,.19,.4,.6,.745,.86,.965];
+$('steps').innerHTML=names.map((n,i)=>`<button data-k="${i}" aria-label="${n}"><span>${n}</span></button>`).join('');
+$('steps').onclick=e=>{const b=e.target.closest('button');if(b)scrollTo({top:story.offsetTop+stop[b.dataset.k]*(story.offsetHeight-innerHeight)})};
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),mix=(a,b,t)=>a+(b-a)*t,sm=t=>t*t*(3-2*t),seg=(p,a,b)=>sm(cl((p-a)/(b-a)));
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mc=(a,b,t)=>{a=hex(a);b=hex(b);return`rgb(${a.map((v,i)=>Math.round(mix(v,b[i],t)))})`};
+const key=(K,x)=>{let i=0;while(i<K.length-2&&x>K[i+1][0])i++;const t=sm(cl((x-K[i][0])/(K[i+1][0]-K[i][0])));return j=>mc(K[i][j],K[i+1][j],t)};
+const SKY=[[600,'#f58f5e','#fcd79c','#e98f55','#c8683a'],[2600,'#f7a868','#fde3b4','#e39a64','#bf6d42'],[4600,'#58b5b4','#fbe6bd','#8ccac4','#5aa9a8'],[6900,'#f2a58c','#fbdcc0','#d98a78','#b3625b'],[12500,'#ee7f5f','#fbcf98','#c9606a','#8e3b4c']];
+let W=0,H=0,G=0,s=1,dpr=1;
+const R=(x,y,w,h,c)=>{g.fillStyle=c;g.fillRect(x,y,w,h)},O=(x,y,r,c)=>{g.fillStyle=c;g.beginPath();g.arc(x,y,r,0,7);g.fill()},
+P=(c,...a)=>{g.fillStyle=c;g.beginPath();for(let i=0;i<a.length;i+=2)g.lineTo(a[i],a[i+1]);g.fill()},
+L=(c,w,...a)=>{g.strokeStyle=c;g.lineWidth=w;g.beginPath();for(let i=0;i<a.length;i+=2)g.lineTo(a[i],a[i+1]);g.stroke()},
+T=(t,x,y,z,c,al='center')=>{g.fillStyle=c;g.font=`700 ${z}px "Reem Kufi",Figtree,sans-serif`;g.textAlign=al;g.fillText(t,x,y)},
+E=(x,y,a,b,r,c)=>{g.fillStyle=c;g.beginPath();g.ellipse(x,y,a,b,r,0,7);g.fill()};
+const size=()=>{W=stage.clientWidth;H=stage.clientHeight;dpr=Math.min(devicePixelRatio||1,W<800?2:1.5);cv.width=W*dpr;cv.height=H*dpr;G=H-Math.max(H*.38,W<720?322:278);s=Math.min((G-60)/540,W/(W<720?640:1150));stage.style.setProperty('--g',G+'px')};
+const palm=(x,h,k,t)=>{g.save();g.translate(x,0);g.scale(k,1*k);const sw=Math.sin(t*.8+x)*5;
+g.strokeStyle='#6b2f1c';g.lineWidth=17;g.lineCap='round';g.beginPath();g.moveTo(0,4);g.quadraticCurveTo(18,-h*.5,sw,-h);g.stroke();
+g.strokeStyle='#a0552f';g.lineWidth=4;g.beginPath();g.moveTo(-5,0);g.quadraticCurveTo(12,-h*.5,sw-5,-h);g.stroke();
+g.translate(sw,-h);for(let i=0;i<11;i++){const a=-Math.PI*(1.16-i*.132)+Math.sin(t+i)*.02,l=138+((i*37)%23),ex=Math.cos(a)*l,ey=Math.sin(a)*l*.55+46,mx=Math.cos(a)*l*.55,my=Math.sin(a)*l*.95-18;
+g.fillStyle=i%2?'#1f6b45':'#2f8a52';g.beginPath();g.moveTo(0,0);g.quadraticCurveTo(mx,my-13,ex,ey);g.quadraticCurveTo(mx,my+20,0,0);g.fill()}
+for(const b of[-26,0,27]){L('#d98a2b',3,0,0,b,26);for(let i=0;i<13;i++)O(b+((i*7)%19)-9,26+i*3.1,5.2,i%3?'#8c3a1c':'#d4812d')}g.restore()};
+const crate=(x,y,w=58,h=34)=>{R(x,y-h,w,h,'#b87440');for(let i=0;i<6;i++)E(x+7+i*(w-14)/5,y-h,7,6,i,['#3a1410','#8c3a1c','#c98336'][i%3]);R(x,y-h+4,w,h-4,'#c98a52');L('#8a4f29',2.5,x,y-h+16,x+w,y-h+16);L('#8a4f29',2.5,x+w/2,y-h+4,x+w/2,y)};
+const CW=330,CH=126;
+const cont=(x,y,c='#d63a1e',d='#b52c14',name,open=0)=>{const l=x-CW/2,t=y-CH;R(l,t,CW,CH,c);
+if(open>0){R(l+12,t+12,CW-24,CH-20,'#3b0d0a');for(let j=0;j<3;j++)for(let i=0;i<5;i++)crate(l+17+i*60,y-9-j*35,56,30)}
+const oh=(CH-20)*(1-open);g.save();g.beginPath();g.rect(l+12,t+12,CW-24,oh);g.clip();R(l+12,t+12,CW-24,CH,c);for(let i=0;i<17;i++)R(l+17+i*18,t+12,8,CH-20,d);if(name)T(name,x,t+78,37,'#fff6ee');g.restore();
+R(l,t,CW,7,'#ffffff3d');R(l,y-8,CW,8,d);R(l,t,8,CH,d);R(l+CW-8,t,8,CH,d)};
+const wheel=(x,a)=>{O(x,-21,21,'#1c0b10');O(x,-21,11,'#d9cfc6');g.save();g.translate(x,-21);g.rotate(a);R(-2.5,-11,5,22,'#8e8078');R(-11,-2.5,22,5,'#8e8078');g.restore()};
+const truck=(x,col,dk)=>{const a=x/21;E(x+40,2,270,7,0,'#2b0f1255');R(x-172,-46,400,13,'#2a171c');
+const f=x+176;g.fillStyle=col;g.beginPath();g.moveTo(f,-34);g.lineTo(f,-150);g.quadraticCurveTo(f+2,-164,f+18,-164);g.lineTo(f+62,-164);g.quadraticCurveTo(f+76,-162,f+82,-146);g.lineTo(f+98,-92);g.lineTo(f+102,-34);g.fill();
+P('#bfe6e3',f+32,-148,f+66,-148,f+84,-95,f+32,-95);P('#ffffff80',f+42,-148,f+52,-148,f+40,-95,f+32,-95);R(f,-60,102,8,dk);R(f+88,-56,14,10,'#ffe9a8');R(f+96,-34,10,9,'#2a171c');R(f-8,-182,7,120,'#8e8078');L(dk,3,f+26,-150,f+26,-62);R(f+32,-80,14,4,'#2a171c');
+for(const w of[-128,-82,-36,130,232])wheel(x+w,a)};
+const ship=(x,t,load)=>{const b=Math.sin(t*1.1)*5;g.save();g.translate(x,b);
+for(const[i,j,c,d]of[[-1,0,'#0d6c73','#0a565c'],[-1,1,'#f0a848','#d58c30'],[1,0,'#f3e3d3','#dcc7b3'],[-1,2,'#7a3216','#642610']])cont(i*340,-70-j*128,c,d);
+R(-660,-330,120,262,'#fff6ee');R(-672,-344,146,18,'#d63a1e');for(let j=0;j<4;j++)for(let i=0;i<3;i++)R(-648+i*34,-310+j*52,24,24,'#0d6c73');R(-630,-400,40,58,'#2b0f12');R(-630,-386,40,14,'#d63a1e');
+if(load)cont(0,-70,undefined,undefined,'RUTAB HOUSE');
+P('#2b0f12',-700,-74,640,-74,760,-112,690,60,-660,60);P('#d63a1e',-672,32,702,32,690,60,-660,60);R(-700,-74,1342,7,'#fff6ee');T('RUTAB HOUSE',440,-12,42,'#fff6ee');g.restore();return b};
+const crane=(x,a,b,tx,hy,hold)=>{const c='#f0a848',d='#c77d22';for(const l of[x-110,x+110]){R(l-11,-470,22,470,c);R(l+4,-470,7,470,d)}L(d,9,x-106,-200,x+106,-460);R(x-121,-215,242,15,c);R(a,-488,b-a,24,c);R(a,-470,b-a,6,d);L(d,5,a+30,-488,x,-590,b-30,-488);R(x-9,-590,18,104,c);R(x-60,-462,66,42,'#0d6c73');R(x-50,-452,38,20,'#bfe6e3');
+R(tx-36,-464,72,15,'#2b0f12');L('#2b0f12',3,tx-28,-450,tx-100,hy-12);L('#2b0f12',3,tx+28,-450,tx+100,hy-12);R(tx-140,hy-13,280,12,'#2b0f12')};
+// sorting hall
+const DC=[['Ajwa','#2a1013',8,9],['Medjool','#8c3a1c',8,13],['Sukkari','#d9952f',8,10],['Safawi','#4f1d22',6,12],['Khalas','#b5651f',7,10]],LY=[-438,-348,-258,-168,-78];
+const belt=(x1,y1,x2,y2,t,c='#2b0f12')=>{const a=Math.atan2(y2-y1,x2-x1),l=Math.hypot(x2-x1,y2-y1);g.save();g.translate(x1,y1);g.rotate(a);g.fillStyle=c;g.beginPath();g.roundRect(-8,0,l+16,15,7);g.fill();for(let i=0;i<l;i+=34)O(i+6,7.5,4,'#a38a80');g.restore()};
+const onPath=d=>{const A=[8390,-112],B=[8900,-372],la=572;if(d<la)return[mix(A[0],B[0],d/la),mix(A[1],B[1],d/la),0];d-=la;if(d<200)return[0,0,-1];d-=200;if(d<250)return[9100+d,d/250,1];d-=250;return[9350+d,1,2]};
+const PL=572+200+250+762;
+const carton=(x,y,c,op,w=88,h=56)=>{if(op){P('#a96c38',x,y-h,x-16,y-h-13,x+4,y-h);P('#a96c38',x+w,y-h,x+w+16,y-h-13,x+w-4,y-h)}R(x,y-h,w,h,'#d39a62');R(x+w-12,y-h,12,h,'#b87f49');if(!op)R(x,y-h,w,9,'#e9c698');R(x+14,y-h+18,w-40,24,'#fff6ee');E(x+14+(w-40)/2,y-h+30,9,6,0,c)};
+const hall=(t,p)=>{R(8040,-600,3400,600,'#f6d9bf');R(8040,-600,3400,150,'#eec4a3');for(let x=8100;x<11400;x+=330){R(x+40,-560,210,74,'#fff3dc');R(x+143,-560,5,74,'#eec4a3')}
+for(let x=8040;x<=11440;x+=680)R(x-11,-600,22,600,'#c9785a');P('#d63a1e',8000,-600,8000,-634,11480,-634,11480,-600);R(8000,-606,3480,9,'#a52a14');
+T('Receiving',8300,-400,40,'#a5523a');T('Sorting',9010,-530+22,0.1,'#a5523a');
+for(const x of[8600,8760]){const y=mix(-112,-372,(x-8390)/510);R(x-6,y,12,-y,'#a38a80')}belt(8390,-104,8900,-364,t);
+DC.forEach((d,i)=>{g.strokeStyle='#8e6f63';g.lineWidth=12;g.beginPath();g.moveTo(9095,-352);g.bezierCurveTo(9200,-352,9230,LY[i]+8,9350,LY[i]+8);g.stroke();belt(9350,LY[i]+2,11010,LY[i]+2,t);T(d[0],9372,LY[i]-30,31,'#2b0f12','left')});
+for(const x of[9700,10070,10560,10960])R(x-6,-436,12,436,'#a38a80');
+for(let k=0;k*16<PL;k++){const d=(k*16+t*62)%PL,[x,y,m]=onPath(d),j=(k*7+Math.floor(k/5)*3)%5,c=DC[j];if(m<0)continue;if(m==2&&x>10112)continue;let py=y;if(m==1){const u=y;py=mix(-362,LY[j],u*u*(3-2*u))}if(m==2)py=LY[j];E(x,py-9,c[3],c[2],m?0:-.47,c[1]);E(x-2,py-12,c[3]*.45,1.6,m?0:-.47,'#ffffff66')}
+// sorter
+R(8886,-500,226,190,'#0d6c73');R(8886,-500,226,14,'#2a8f92');R(9092,-486,20,176,'#0a565c');R(8912,-462,150,96,'#042c31');E(8987,-414,58,36,0,'#7fd6d0');O(8987,-414,25,'#d63a1e');O(8980,-422,8,'#fff');for(let i=0;i<3;i++)O(8924+i*26,-336,8,['#f0c473','#7fd6d0','#d63a1e'][(i+Math.floor(t*2))%3]);R(8910,-310,14,310,'#0a565c');R(9074,-310,14,310,'#0a565c');
+// cartons move one step, pause and fill
+const q=t/3.6,f=q%1,off=f<.68?0:sm((f-.68)/.32);DC.forEach((d,i)=>{for(let n=5;n>=-1;n--){const x=10106+(n+off)*172;if(x>10940||x<9990)continue;if(n+off<.45){carton(x,LY[i],d[1],1);if(n>=0)for(let z=0;z<5*Math.min(1,f*1.5);z++)E(x+14+z*14,LY[i]-57,8,7,z,d[1])}else carton(x,LY[i],d[1],0)}});
+R(10330,-520,18,520,'#d63a1e');R(10500,-520,18,520,'#d63a1e');R(10318,-540,212,40,'#d63a1e');T('Seal and label',10424,-512,24,'#fff');
+for(let c=0;c<3;c++)for(let r=0;r<5;r++)carton(11080+c*92,-16-r*60,DC[(r+c)%5][1],0);R(11070,-16,290,16,'#8a4f29')};
+const shop=(x,w,h,c,a,n)=>{R(x,-h,w,h,c);R(x,-h,w,14,'#2b0f1233');for(let j=h-60;j>190;j-=74)for(let i=0;i<3;i++)R(x+26+i*(w-72)/2.3,-j,34,44,'#fde3b4');R(x+18,-118,w-100,104,'#fde3b4');for(let i=0;i<4;i++)carton(x+26+i*((w-120)/4),-14,DC[i][1],0,44,34);R(x+w-66,-118,48,118,'#2b0f12');const m=8;for(let i=0;i<m;i++){const q=w/m;P(i%2?'#fff6ee':a,x+i*q,-158,x+i*q+q,-158,x+i*q+q+(i-3)*2,-118,x+i*q+(i-4)*2,-118)}T(n,x+w/2,-168,25,'#2b0f12')};
+const draw=(p,t)=>{
+// container and camera
+let x,y=-46,on='truckA',cam,hook=-1;const rise=-300;
+if(p<.24)x=mix(600,2500,seg(p,.085,.24));
+else if(p<.315){const a=seg(p,.245,.265),b=seg(p,.262,.295),c=seg(p,.292,.312);x=mix(2500,3600,b);y=mix(mix(-46,rise,a),-70,c);on='craneA'}
+else if(p<.5){x=mix(3600,5700,seg(p,.315,.5));y=-70;on='ship'}
+else if(p<.575){const a=seg(p,.503,.523),b=seg(p,.52,.552),c=seg(p,.549,.57);x=mix(5700,6900,b);y=mix(mix(-70,rise,a),-46,c);on='craneB'}
+else{x=mix(6900,8300,seg(p,.575,.665));on='truckB'}
+cam=x;if(p>.67)cam=mix(8300,9330,seg(p,.67,.735));if(p>.77)cam=mix(9330,10500,seg(p,.77,.845));if(p>.88)cam=mix(10500,12150,seg(p,.88,.96));
+const wide=W/s,focus=W<720?.5:(p<.67?.56:.5),cx=cam-wide*focus+(W<720&&p>.66&&p<.88?(p<.77?30:0):0),shipX=p<.315?3600:p<.5?x:5700;
+g.setTransform(dpr,0,0,dpr,0,0);const K=key(SKY,cam),gr=g.createLinearGradient(0,0,0,G);gr.addColorStop(0,K(1));gr.addColorStop(1,K(2));R(0,0,W,G+2,gr);
+// sun and far layers
+const sun=W*(.8-.0000336*cam*.9);O(sun,G*.5,G*.2,'#fff3d066');O(sun,G*.5,G*.155,'#fff3d0');
+for(let i=0;i<5;i++){const z=((i*470-cam*.05)%(W+500)+W+500)%(W+500)-250,yy=G*(.2+(i*37%23)/100);g.fillStyle='#fff6ee77';g.beginPath();g.ellipse(z,yy,90*s+30,9,0,0,7);g.ellipse(z+50,yy-9,50*s+16,8,0,0,7);g.fill()}
+const sea=seg(cam,2500,3500)*(1-seg(cam,5700,6900));
+for(const[f,am,ba,ci,q]of[[.12,52,96,3,.0042],[.3,38,42,4,.0063]]){g.fillStyle=K(ci);g.beginPath();g.moveTo(0,G);for(let i=0;i<=W+12;i+=12){const u=(i/s+cam*f);g.lineTo(i,G-s*((ba+am*Math.sin(u*q)+am*.4*Math.sin(u*q*2.3+1))*(1-sea*.93)+sea*6))}g.lineTo(W,G);g.fill()}
+g.setTransform(dpr*s,0,0,dpr*s,-cx*s*dpr,G*dpr);const a=cx-60,b=cx+wide+60,dn=(H-G)/s+20,vis=(m,n)=>n>a&&m<b;
+// ground
+R(a,0,b-a,dn,'#2b0f12');R(a,0,b-a,9,'#6b2f1c');
+// grove
+if(a<2300){for(const[q,h,k]of[[-420,250,1],[-190,330,1.12],[60,280,.95],[250,360,1.15],[930,340,1.15],[1130,260,.95],[1380,320,1.1],[1640,250,.9],[1900,300,1]])if(vis(q-190,q+190))palm(q,h,k,t);for(const[q,j]of[[270,3],[335,2],[205,1]])for(let i=0;i<j;i++)crate(q,-i*35)}
+// port yard stacks
+for(const[q,j,c,d]of[[2050,0,'#0d6c73','#0a565c'],[2050,1,'#f0a848','#d58c30'],[7330,0,'#f3e3d3','#dcc7b3'],[7330,1,'#0d6c73','#0a565c'],[7330,2,'#f0a848','#d58c30']])if(vis(q-170,q+170)&&!(q<3000&&p<.1))cont(q,-4-j*127,c,d);
+// water
+if(vis(2900,6500)){const wa=Math.max(a,2900),wb=Math.min(b,6500);if(vis(shipX-720,shipX+780)&&p<.64){const load=on=='ship',bob=ship(shipX,t,load)}
+const wave=(c,o,h,v)=>{g.fillStyle=c;g.beginPath();g.moveTo(wa,dn);for(let i=wa;i<=wb;i+=16)g.lineTo(i,o+Math.sin(i*.021+t*v)*h+Math.sin(i*.009-t)*h*.6);g.lineTo(wb,dn);g.fill()};wave('#2a9a9b',4,6,1.5);wave('#0d6c73',17,5,-1.2);wave('#07434b',32,4,1);
+if(p>.315&&p<.5)for(let i=0;i<7;i++)E(shipX-690-i*52,10+i%3*5,34-i*2,4,0,'#fff6ee99');
+for(const q of[2862,6500]){R(q,-6,38,dn+6,'#471f1f');R(q,-6,38,10,'#f0a848')}}
+const tA=p<.24?x:2500,tB=p<.575?6900:x,cA=on=='craneA',cB=on=='craneB';
+if(vis(2350,3850))crane(2770,2380,3800,cA?x:p<.24?2900:3600,cA?y-CH:-360);
+if(vis(5600,7100))crane(6660,5540,7060,cB?x:p<.5?6200:6900,cB?y-CH:-360);
+if(vis(8000,11500))hall(t,p);
+// delivery street
+if(b>11500){shop(11620,330,430,'#e9a07e','#d63a1e','Sweet maker');shop(11970,390,330,'#7fc4bf','#0d6c73','Wholesale market');shop(12380,320,480,'#f0c473','#7a3216','Hotel kitchen');shop(12720,360,350,'#e9a07e','#0d6c73','Supermarket');shop(13100,360,440,'#7fc4bf','#d63a1e','Gift boxes')}
+if(vis(tA-200,tA+300)){truck(tA,'#0d6c73','#0a565c')}
+if(p>.49&&vis(tB-200,tB+300))truck(tB,'#0d6c73','#0a565c');
+if(on!='ship')cont(x,y,undefined,undefined,'RUTAB HOUSE',p<.1?1-seg(p,.04,.08):seg(p,.655,.69));
+if(p>.66&&vis(8380,8920)){belt(8390,-104,8900,-364,t);for(let d=(t*62)%16;d<560;d+=16){const[q,r]=onPath(d),k=Math.round((d-(t*62)%16)/16)-Math.floor(t*62/16),c=DC[((k*7+Math.floor(k/5)*3)%5+5)%5];E(q,r-1,c[3],c[2],-.47,c[1])}R(8886,-500,30,190,'#0d6c73')}
+if(p>.86){const u=11640+seg(p,.9,1)*700;truck(u,'#d63a1e','#a52a14');const l=u-CW/2;R(l,-46-CH-14,CW,CH+14,'#fff6ee');R(l,-72,CW,12,'#d63a1e');T('RUTAB HOUSE',u,-108,39,'#2b0f12');E(u-126,-160,9,14,.5,'#7a3216')}
+};
+let cur=-1,act=-1,clock=0,last=0,seen=true,dirty=true;
+const target=()=>cl((scrollY-story.offsetTop)/(story.offsetHeight-innerHeight));
+const frame=now=>{const dt=Math.min(.05,(now-last)/1e3||0);last=now;if(seen){const q=target();if(cur<0||calm.matches)dirty=dirty||cur!=q,cur=q;else cur+=(q-cur)*(1-Math.exp(-dt*9));if(!calm.matches)clock+=dt;if(!calm.matches||dirty){draw(cur,clock+20);dirty=false}
+let i=0;while(i<6&&cur>=cut[i+1])i++;[...$('steps').children].forEach((e,j)=>e.style.setProperty('--f',cl((cur-cut[j])/(cut[j+1]-cut[j]))*100+'%'));
+if(i!=act){act=i;[...$('caps').children].forEach((e,j)=>e.classList.toggle('on',j==i));[...$('steps').children].forEach((e,j)=>{e.classList.toggle('on',j==i);j==i?e.setAttribute('aria-current','step'):e.removeAttribute('aria-current')})}}
+requestAnimationFrame(frame)};
+const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting});io.observe(story);
+const ro=new ResizeObserver(()=>{size();dirty=true});ro.observe(stage);size();document.fonts?.ready.then(()=>dirty=true);requestAnimationFrame(frame);
+}</script></body></html>
